@@ -1,0 +1,72 @@
+{
+  "leaders": [
+    {
+      "id": "1",
+      "name": "नमूना नेता 1",
+      "position": "विधायक",
+      "constituency": "नमूना क्षेत्र A",
+      "party": "नमूना दल",
+      "district": "नमूना जिला 1",
+      "records": [
+        {
+          "title": "नमूना: संपत्ति घोषणा",
+          "details": "यह नमूना पाठ है, असली जानकारी नहीं।",
+          "sourceName": "नमूना स्रोत (उदाहरण)",
+          "sourceUrl": "https://example.com/sample-1",
+          "status": "DECLARED",
+          "verified": true
+        },
+        {
+          "title": "नमूना: न्यायालय का मामला",
+          "details": "नमूना पाठ। इस मामले में आरोप अदालत में सिद्ध नहीं हुआ है।",
+          "sourceName": "नमूना स्रोत (उदाहरण)",
+          "sourceUrl": "https://example.com/sample-2",
+          "status": "PENDING",
+          "verified": true
+        },
+        {
+          "title": "नमूना: अप्रमाणित दावा",
+          "details": "यह रिकॉर्ड सत्यापित नहीं है, इसलिए दिखाई नहीं देगा।",
+          "sourceName": "",
+          "sourceUrl": "",
+          "status": "ALLEGED",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "नमूना नेता 2",
+      "position": "सांसद",
+      "constituency": "नमूना क्षेत्र B",
+      "party": "नमूना दल",
+      "district": "नमूना जिला 2"
+    },
+    {
+      "id": "3",
+      "name": "नमूना नेता 3",
+      "position": "विधायक",
+      "constituency": "नमूना क्षेत्र C",
+      "party": "नमूना दल",
+      "district": "नमूना जिला 1",
+      "records": [
+        {
+          "title": "नमूना: विकास कार्य रिपोर्ट",
+          "details": "यह नमूना पाठ है, असली जानकारी नहीं।",
+          "sourceName": "नमूना स्रोत (उदाहरण)",
+          "sourceUrl": "https://example.com/sample-3",
+          "status": "DECLARED",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "नमूना नेता 4 (ऑनलाइन)",
+      "position": "विधायक",
+      "constituency": "नमूना क्षेत्र D",
+      "party": "नमूना दल",
+      "district": "नमूना जिला 2"
+    }
+  ]
+}
