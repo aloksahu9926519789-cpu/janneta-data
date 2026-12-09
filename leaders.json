@@ -14,7 +14,8 @@
           "sourceName": "नमूना स्रोत (उदाहरण)",
           "sourceUrl": "https://example.com/sample-1",
           "status": "DECLARED",
-          "verified": true
+          "verified": true,
+          "asOf": "2026-12-01"
         },
         {
           "title": "नमूना: न्यायालय का मामला",
@@ -22,7 +23,8 @@
           "sourceName": "नमूना स्रोत (उदाहरण)",
           "sourceUrl": "https://example.com/sample-2",
           "status": "PENDING",
-          "verified": true
+          "verified": true,
+          "asOf": "2026-12-02"
         },
         {
           "title": "नमूना: अप्रमाणित दावा",
@@ -30,7 +32,8 @@
           "sourceName": "",
           "sourceUrl": "",
           "status": "ALLEGED",
-          "verified": false
+          "verified": false,
+          "asOf": "2026-12-03"
         }
       ]
     },
@@ -40,7 +43,18 @@
       "position": "सांसद",
       "constituency": "नमूना क्षेत्र B",
       "party": "नमूना दल",
-      "district": "नमूना जिला 2"
+      "district": "नमूना जिला 2",
+      "records": [
+        {
+          "title": "नमूना: असुरक्षित लिंक वाला रिकॉर्ड",
+          "details": "इसका लिंक https से शुरू नहीं होता, इसलिए दिखाई नहीं देगा।",
+          "sourceName": "नमूना स्रोत (उदाहरण)",
+          "sourceUrl": "http://example.com/insecure",
+          "status": "DECLARED",
+          "verified": true,
+          "asOf": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "3",
@@ -56,7 +70,17 @@
           "sourceName": "नमूना स्रोत (उदाहरण)",
           "sourceUrl": "https://example.com/sample-3",
           "status": "DECLARED",
-          "verified": true
+          "verified": true,
+          "asOf": "2026-11-30"
+        },
+        {
+          "title": "नमूना: बिना तारीख़ का रिकॉर्ड",
+          "details": "इसमें तारीख़ नहीं है, इसलिए दिखाई नहीं देगा।",
+          "sourceName": "नमूना स्रोत (उदाहरण)",
+          "sourceUrl": "https://example.com/sample-4",
+          "status": "DECLARED",
+          "verified": true,
+          "asOf": ""
         }
       ]
     },
