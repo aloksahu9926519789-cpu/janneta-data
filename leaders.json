@@ -35,6 +35,26 @@
           "verified": false,
           "asOf": "2026-12-03"
         }
+      ],
+      "works": [
+        {
+          "title": "नमूना: सड़क निर्माण",
+          "details": "यह नमूना पाठ है, असली जानकारी नहीं।",
+          "status": "ONGOING",
+          "sourceName": "नमूना स्रोत (उदाहरण)",
+          "sourceUrl": "https://example.com/work-1",
+          "verified": true,
+          "asOf": "2026-12-02"
+        },
+        {
+          "title": "नमूना: अप्रमाणित कार्य दावा",
+          "details": "यह कार्य सत्यापित नहीं है, इसलिए दिखाई नहीं देगा।",
+          "status": "PLANNED",
+          "sourceName": "",
+          "sourceUrl": "",
+          "verified": false,
+          "asOf": "2026-12-03"
+        }
       ]
     },
     {
@@ -81,6 +101,17 @@
           "status": "DECLARED",
           "verified": true,
           "asOf": ""
+        }
+      ],
+      "works": [
+        {
+          "title": "नमूना: स्कूल भवन मरम्मत",
+          "details": "यह नमूना पाठ है, असली जानकारी नहीं।",
+          "status": "COMPLETED",
+          "sourceName": "नमूना स्रोत (उदाहरण)",
+          "sourceUrl": "https://example.com/work-3",
+          "verified": true,
+          "asOf": "2026-11-29"
         }
       ]
     },
